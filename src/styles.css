@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #f4ebe0;
+  --color-bg-deep: #eadccb;
+  --color-surface: #fffaf3;
+  --color-surface-2: #f7efe4;
+  --color-ink: #2a1c16;
+  --color-ink-soft: #5c4a3e;
+  --color-muted: #8a7464;
+  --color-line: #e2d3c2;
+  --color-line-strong: #cbb7a3;
+  --color-primary: #7a1f2b;
+  --color-primary-hover: #641822;
+  --color-primary-fg: #fffaf3;
+  --color-accent: #7a1f2b;
+  --color-user: #7a1f2b;
+  --color-user-fg: #fffaf3;
+  --color-bot: #fffaf3;
+  --color-bot-fg: #2a1c16;
+  --color-danger: #9b2c2c;
+
+  --font-display: "Noto Serif TC", "Songti TC", "Times New Roman", serif;
+  --font-sans: "Noto Sans TC", "PingFang HK", "Hiragino Sans CNS", system-ui, sans-serif;
+
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-2xl: 32px;
+
+  --shadow-soft: 0 10px 30px -18px rgb(42 28 22 / 0.35);
+  --shadow-lift: 0 18px 40px -24px rgb(42 28 22 / 0.4);
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html,
+  body,
+  #app {
+    min-height: 100%;
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+    font-family: var(--font-display);
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
